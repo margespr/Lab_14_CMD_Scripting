@@ -1,0 +1,2 @@
+Java is fun
+command line programs are useful
